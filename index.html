@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DUALLE Perfumes - Descubra Aromas Exclusivos">
+    <title>DUALLE Perfumes - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html" class="logo">
+                    <img src="images/dualle-logo.png" alt="DUALLE">
+                </a>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Buscar perfumes...">
+                    <button type="button">🔍</button>
+                </div>
+                <div class="header-actions">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        🛒 <span id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Descubra Aromas Exclusivos</h1>
+                <p>Perfumes premium de marcas internacionais com as melhores fragrâncias do mercado. Encontre o seu perfume ideal.</p>
+                <div class="hero-buttons">
+                    <a href="loja.html" class="btn btn-primary">Explorar Loja</a>
+                    <a href="https://wa.me/558499332400" target="_blank" class="btn btn-secondary">Fale Conosco</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Imagem ou ícone decorativo -->
+                <img src="images/dualle-icon.png" alt="Perfume Icon" style="max-width: 300px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Nossas Categorias</h2>
+            <p>Encontre a fragrância perfeita para cada ocasião.</p>
+            <div class="categories-grid">
+                <a href="loja.html?category=Feminino" class="category-card">
+                    <div class="category-emoji">🌸</div>
+                    <h3>Feminino</h3>
+                    <p>Fragrâncias delicadas e marcantes.</p>
+                </a>
+                <a href="loja.html?category=Masculino" class="category-card">
+                    <div class="category-emoji">👑</div>
+                    <h3>Masculino</h3>
+                    <p>Aromas fortes e sofisticados.</p>
+                </a>
+                <a href="loja.html?category=Unissex" class="category-card">
+                    <div class="category-emoji">⭐</div>
+                    <h3>Unissex</h3>
+                    <p>Para todos os gostos e estilos.</p>
+                </a>
+                <a href="loja.html?category=Premium" class="category-card">
+                    <div class="category-emoji">💎</div>
+                    <h3>Premium</h3>
+                    <p>O melhor da perfumaria de luxo.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Sobre</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Compras</h4>
+                    <ul>
+                        <li><a href="#">Como Comprar</a></li>
+                        <li><a href="#">Frete</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Rastrear</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Conecte-se</h4>
+                    <ul>
+                        <li><a href="https://wa.me/558499332400" target="_blank">WhatsApp</a></li>
+                        <li><a href="https://instagram.com/dualleperfumes" target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DUALLE Perfumes. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carrinho Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <h3>Seu Carrinho</h3>
+            <div id="cartItems" class="cart-items"></div>
+            <div id="cartFooter" class="cart-footer">
+                <!-- Total e botão de checkout serão injetados aqui pelo JavaScript -->
+            </div>
+            <button class="close-btn" onclick="toggleCart()">✕</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

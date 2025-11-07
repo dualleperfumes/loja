@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DUALLE Perfumes - Loja de Fragrâncias">
+    <title>DUALLE Perfumes - Loja</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html" class="logo">
+                    <img src="images/dualle-logo.png" alt="DUALLE">
+                </a>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Buscar perfumes...">
+                    <button type="button">🔍</button>
+                </div>
+                <div class="header-actions">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        🛒 <span id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="shop-container">
+        <!-- Sidebar Filtros -->
+        <aside class="sidebar">
+            <h3>Filtros</h3>
+            
+            <div class="filter-group">
+                <h4>Categorias</h4>
+                <label><input type="radio" name="category" value="Todos" checked> Todos</label>
+                <label><input type="radio" name="category" value="Feminino"> Feminino</label>
+                <label><input type="radio" name="category" value="Masculino"> Masculino</label>
+                <label><input type="radio" name="category" value="Unissex"> Unissex</label>
+                <label><input type="radio" name="category" value="Premium"> Premium</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Tipos</h4>
+                <label><input type="radio" name="type" value="Todos" checked> Todos</label>
+                <label><input type="radio" name="type" value="Eau de Parfum"> Eau de Parfum</label>
+                <label><input type="radio" name="type" value="Eau de Toilette"> Eau de Toilette</label>
+                <label><input type="radio" name="type" value="Colonia"> Colônia</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Faixa de Preço</h4>
+                <div class="price-inputs">
+                    <input type="number" id="minPrice" placeholder="Mín" value="0">
+                    <input type="number" id="maxPrice" placeholder="Máx" value="550">
+                </div>
+                <button class="btn btn-primary" onclick="applyFilters()">Aplicar</button>
+            </div>
+
+            <button class="btn btn-secondary" onclick="clearFilters()" style="width: 100%; margin-top: 10px;">Limpar Filtros</button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="shop-main">
+            <div class="shop-header">
+                <h1>Loja</h1>
+                <select id="sortBy" onchange="applyFilters()">
+                    <option value="relevancia">Relevância</option>
+                    <option value="preco-asc">Menor Preço</option>
+                    <option value="preco-desc">Maior Preço</option>
+                    <option value="nome">Nome (A-Z)</option>
+                </select>
+            </div>
+
+            <p id="productCount">Mostrando 0 de 0 produtos</p>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Produtos serão adicionados aqui via JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Carrinho Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <h3>Seu Carrinho</h3>
+            <div id="cartItems" class="cart-items"></div>
+            <div id="cartFooter" class="cart-footer">
+                <!-- Total e botão de checkout serão injetados aqui pelo JavaScript -->
+            </div>
+            <button class="close-btn" onclick="toggleCart()">✕</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Sobre</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Compras</h4>
+                    <ul>
+                        <li><a href="#">Como Comprar</a></li>
+                        <li><a href="#">Frete</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Rastrear</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Conecte-se</h4>
+                    <ul>
+                        <li><a href="https://wa.me/558499332400" target="_blank">WhatsApp</a></li>
+                        <li><a href="https://instagram.com/dualleperfumes" target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DUALLE Perfumes. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/products_data.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>
